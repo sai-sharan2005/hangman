@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p id="title">Hangman Game</p>
+
+    <!-- Category Selection Page -->
+    <div class="category-screen">
+        <h2>Select a Category</h2>
+        <div class="category-buttons">
+            <button data-category="sports">Sports</button>
+            <button data-category="science">Science</button>
+            <button data-category="animals">Animals</button>
+            <button data-category="art">Art</button>
+        </div>
+    </div>
+
+    <!-- Game Modal -->
+    <div class="game-modal">
+        <div class="content">
+            <img decoding="async" src="images/lost.svg" alt="svg">
+            <h4>Game Over!</h4>
+            <p>The correct word was: <b>rainbow</b></p>
+            <button class="play-again">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Game Container -->
+    <div class="container" style="display:none;">
+        <div class="hangman-box">
+            <img decoding="async" src="images/hangman-0.svg" alt="hangman-img">
+        </div>
+        <div class="game-box">
+            <ul class="word-display"></ul>
+            <h4 class="hint-text">Hint: <b></b></h4>
+            <h4 class="guesses-text">Incorrect guesses: <b></b></h4>
+            <h4 class="timer-text">Time left: <b>30s</b></h4>
+            <div class="keyboard"></div>
+        </div>
+    </div>
+
+    <script src="word-list.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
